@@ -33,7 +33,9 @@
 
 </div>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6e95c160.gif" width="100%" alt="Animated divider" />
+</p>
 
 ## `whoami` — About Me
 
@@ -82,7 +84,9 @@ I aim to become an AI/ML engineer who turns ideas into reliable, practical appli
 </tr>
 </table>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6e95c160.gif" width="100%" alt="Animated divider" />
+</p>
 
 ## `education` — Education
 
@@ -90,7 +94,9 @@ I aim to become an AI/ML engineer who turns ideas into reliable, practical appli
 | :--- | :--- | :---: | :--- |
 | **R. C. Patel Institute of Technology** | B.Tech — Artificial Intelligence & Machine Learning | 2025 – Present | Shirpur, Maharashtra |
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6e95c160.gif" width="100%" alt="Animated divider" />
+</p>
 
 ## `achievements` — Achievements
 
@@ -127,7 +133,9 @@ I aim to become an AI/ML engineer who turns ideas into reliable, practical appli
   <img src="https://img.shields.io/badge/Certificate%20ID-RIU260427KRUQ84-8A2BE2?style=for-the-badge&labelColor=0A0A0A" alt="Certificate ID RIU260427KRUQ84" />
 </p>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6e95c160.gif" width="100%" alt="Animated divider" />
+</p>
 
 ## `experience` — Internships
 
@@ -142,11 +150,17 @@ I aim to become an AI/ML engineer who turns ideas into reliable, practical appli
 - Completed a Data Science internship focused on practical data analysis and ML workflows.
 - [View Experience on LinkedIn](https://www.linkedin.com/in/bhushan-fulari/details/experience/)
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6e95c160.gif" width="100%" alt="Animated divider" />
+</p>
 
 ## `tech_stack` — Technologies & Tools
 
 <div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="260" alt="Tech stack animation" />
+
+<br/><br/>
 
 **Languages**  
 <img src="https://skillicons.dev/icons?i=py,java,c,cpp&theme=dark" alt="Languages" />
@@ -173,7 +187,9 @@ I aim to become an AI/ML engineer who turns ideas into reliable, practical appli
 
 </div>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6e95c160.gif" width="100%" alt="Animated divider" />
+</p>
 
 ## `projects` — Featured Projects
 
@@ -206,7 +222,9 @@ I aim to become an AI/ML engineer who turns ideas into reliable, practical appli
 
 </details>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6e95c160.gif" width="100%" alt="Animated divider" />
+</p>
 
 ## `github_stats` — GitHub Statistics
 
@@ -227,7 +245,9 @@ I aim to become an AI/ML engineer who turns ideas into reliable, practical appli
 
 </div>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6e95c160.gif" width="100%" alt="Animated divider" />
+</p>
 
 ## `contributions` — Contribution Snake
 
@@ -251,7 +271,9 @@ I aim to become an AI/ML engineer who turns ideas into reliable, practical appli
 
 </div>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6e95c160.gif" width="100%" alt="Animated divider" />
+</p>
 
 ## `connect` — Let's Connect
 
