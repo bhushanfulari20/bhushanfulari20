@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,50:7B2FF7,100:00FF9C&height=210&section=header&text=Bhushan%20Fulari&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20ML%20Undergraduate%20%7C%20Python%20Developer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,50:7B2FF7,100:00FF9C&height=210&section=header&text=Bhushan%20Fulari&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%2F%20ML%20Undergraduate%20%7C%20Python%20Developer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=00FF9C&center=true&vCenter=true&width=680&lines=AI+%26+ML+Engineering+Student+%40+RCPIT;Python+%26+Full-Stack+AI+Developer;CodeAstra+India+2026+Finalist+%E2%80%94+Rank+22%2F1%2C231;Rack+It+Up+2026+%E2%80%94+48-Hr+National+Hackathon;Open+to+Internships+%26+Collaborations" alt="Typing SVG" />
 
@@ -50,7 +50,7 @@ location: Maharashtra, India
 focus:
   - Artificial Intelligence & Machine Learning
   - Full-Stack AI Applications
-  - Data Structures & Algorithms (Java / C++)
+  - Data Structures & Algorithms 
 
 currently_learning:
   - Object-Oriented Programming & DSA
